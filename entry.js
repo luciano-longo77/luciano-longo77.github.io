@@ -75,6 +75,10 @@ var small  = window.matchMedia('(max-width: 768px)').matches;
       var v = el.getAttribute('data-' + lang);
       if(v !== null) el.textContent = v;
     });
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){
+      var v = el.getAttribute('data-aria-' + lang);
+      if(v !== null) el.setAttribute('aria-label', v);
+    });
     document.querySelectorAll('.door').forEach(function(a){
       a.setAttribute('href', base + (a.getAttribute('data-anchor') || ''));
     });

@@ -102,7 +102,7 @@ h1 .accent{color:var(--gold-light)}
   padding:.3rem .78rem;border:0;border-radius:999px;background:transparent;color:rgba(226,232,240,.72);
   cursor:pointer;transition:background .3s var(--ease),color .3s var(--ease)}
 .lang-btn:hover{color:var(--gold-light)}
-.lang-btn.active{background:var(--gold);color:#0f172a}
+.lang-btn.active{background:var(--gold);color:#000}
 .lang-btn:focus-visible{outline:2px solid var(--gold-light);outline-offset:2px}
 @media(max-width:480px){.lang-bar{top:.7rem;right:.7rem}.lang-btn{padding:.28rem .7rem;font-size:.6rem}}
 
@@ -124,7 +124,7 @@ h1 .accent{color:var(--gold-light)}
 @keyframes sweep{0%{transform:translateX(-160%) skewX(-18deg)}45%,100%{transform:translateX(330%) skewX(-18deg)}}
 /* stato attivo: sollevamento SOLO dove c'è un vero hover (mouse) + focus da tastiera */
 .door:focus-visible{transform:translateY(-5px);border-color:var(--gold);
-  background:rgba(30,41,59,.92);box-shadow:0 14px 34px -12px rgba(148,122,75,.55);outline:none}
+  background:rgba(30,41,59,.92);box-shadow:0 14px 34px -12px rgba(148,122,75,.55);outline:2px solid var(--gold-light);outline-offset:2px}
 .door:focus-visible .go{opacity:1;transform:translateX(0)}
 @media(hover:hover){
   .door:hover{transform:translateY(-5px);border-color:var(--gold);

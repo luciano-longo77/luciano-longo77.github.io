@@ -43,7 +43,7 @@ window.scrollResearch = function(direction) {
         const card = container.querySelector('article');
         const gap = 24; // 1.5rem (gap-6)
         const scrollAmount = direction * ((card?.offsetWidth || 320) + gap);
-        container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        container.scrollBy({ left: scrollAmount, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
 };
 
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (target) {
                 e.preventDefault();
                 const offset = target.getBoundingClientRect().top + window.pageYOffset - 100;
-                window.scrollTo({ top: offset, behavior: 'smooth' });
+                window.scrollTo({ top: offset, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
                 history.pushState(null, '', href);
             }
         });
@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 pres.classList.remove('section-hidden');
                 pres.classList.add('section-reveal');
             }
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
         });
     }
 
