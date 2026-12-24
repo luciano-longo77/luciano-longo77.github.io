@@ -1099,7 +1099,7 @@
                             <span
                                 class="relative inline-flex items-center gap-2 px-3 py-1.5 bg-gold/20 text-gold text-xs uppercase tracking-widest rounded-full group-hover/card:bg-gold/30 transition-colors duration-300">
                                 <span class="w-1.5 h-1.5 bg-gold rounded-full animate-pulse" aria-hidden="true"></span>
-                                In Analysis
+                                In analisi
                             </span>
                             <span
                                 class="absolute bottom-8 right-8 text-gold/0 group-hover/card:text-gold group-hover/card:translate-x-0 -translate-x-2 transition-all duration-300 text-lg opacity-0 group-hover/card:opacity-100"
@@ -1107,9 +1107,11 @@
                         </article>
 
                         <!-- CARD 4: Protocollo di trascrizione assistita da IA -->
-                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol" target="_blank" rel="noopener noreferrer"
+                        <article
                             class="group/card relative flex-shrink-0 w-80 md:w-96 bg-brand-800/80 backdrop-blur-sm p-8 rounded-2xl border border-white/5 hover:border-gold/50 hover:shadow-2xl hover:shadow-gold/10 transition-all duration-500 ease-out snap-start cursor-pointer hover:-translate-y-1"
-                            aria-label="Protocollo di trascrizione assistita da IA: vai al repository">
+                            onclick="openModal('modal-protocollo')" tabindex="0"
+                            onkeydown="if(event.key==='Enter'||event.key===' ')openModal('modal-protocollo')"
+                            aria-label="Progetto Protocollo di Trascrizione Assistita da IA: approfondisci">
                             <div class="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-gold/10 to-transparent rounded-bl-full opacity-0 group-hover/card:opacity-100 transition-opacity duration-500"
                                 aria-hidden="true"></div>
                             <div class="absolute top-4 right-4 w-2 h-2 bg-gold rounded-full animate-pulse"
@@ -1119,7 +1121,7 @@
                                 <span class="absolute -inset-2 bg-gold/20 rounded-full blur-md opacity-0 group-hover/card:opacity-100 transition-opacity duration-300"></span>
                             </div>
                             <h3 class="text-xl font-serif mb-3 relative inline-block">
-                                <span class="relative z-10 group-hover/card:text-gold transition-colors duration-300">Protocollo di trascrizione assistita da IA</span>
+                                <span class="relative z-10 group-hover/card:text-gold transition-colors duration-300">Protocollo di Trascrizione Assistita da IA</span>
                                 <span class="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-gold to-transparent group-hover/card:w-full transition-all duration-500"></span>
                             </h3>
                             <p class="text-[#cbd5e1] text-sm leading-relaxed">Protocollo aperto e riproducibile<br>
@@ -1130,8 +1132,8 @@
                                 In corso
                             </span>
                             <span class="absolute bottom-8 right-8 text-gold/0 group-hover/card:text-gold transition-all duration-300 text-sm opacity-0 group-hover/card:opacity-100"
-                                aria-hidden="true">Vai al repo →</span>
-                        </a>
+                                aria-hidden="true">Approfondisci →</span>
+                        </article>
                     </div>
 
                     <!-- Controls & Dots -->
@@ -1477,6 +1479,59 @@
                         <a href="https://marketplace.sshopencloud.eu/training-material/niqkwP" target="_blank" rel="noopener noreferrer"
                             class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
                             <i class="fas fa-external-link-alt w-5 text-center"></i> Training · SSH Open Marketplace · TEI-IA Model
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+     MODAL 4: PROTOCOLLO
+     ========================================== -->
+        <div id="modal-protocollo" class="fixed inset-0 z-[9999] hidden" role="dialog" aria-modal="true" aria-labelledby="modal-protocollo-title"
+            aria-hidden="true">
+            <div class="absolute inset-0 bg-brand-900/80 backdrop-blur-sm" onclick="closeModal('modal-protocollo')"
+                aria-hidden="true"></div>
+            <div class="flex items-center justify-center min-h-screen p-4">
+                <div class="bg-white rounded-xl shadow-2xl w-full max-w-3xl relative flex flex-col"
+                    style="max-height: 85vh;" onclick="event.stopPropagation()">
+
+                    <div
+                        class="flex justify-between items-center p-6 border-b border-gray-100 shrink-0 bg-white rounded-t-xl z-10">
+                        <h3 id="modal-protocollo-title" class="text-2xl font-serif text-brand-900 flex items-center gap-3">
+                            <i class="fas fa-robot text-gold"></i> Protocollo di Trascrizione Assistita da IA
+                        </h3>
+                        <button onclick="closeModal('modal-protocollo')"
+                            class="text-gray-400 hover:text-red-500 hover:bg-gray-100 rounded-full w-8 h-8 flex items-center justify-center transition-colors"
+                            aria-label="Chiudi">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="overflow-y-auto p-8 text-gray-700 space-y-4 text-sm leading-relaxed flex-1">
+                        <p>Un modello editoriale operativo per portare <strong>su larga scala la trascrizione interpretativa</strong> di manoscritti omogenei, mantenendo all'editore l'autorità sulle decisioni normative. Un modello linguistico di grandi dimensioni (LLM) opera come <strong>acceleratore sotto supervisione</strong>, non come decisore.</p>
+                        <p>Ciò che distingue il protocollo da un'edizione digitale non è il testo, ma la <strong>misura</strong>: quanto intervento editoriale umano resta necessario, per classe di fenomeno e con il luogo preciso di ciascun intervento.</p>
+                        <p>Il protocollo distingue la trascrizione <strong>diplomatica (A)</strong>, di servizio e non pubblicata, dalla trascrizione <strong>interpretativa (B)</strong>, che è l'edizione. Dal secondo lotto, per ogni facciata cinque trascrizioni, prodotte da Claude e da Gemini, due volte ciascuno in sessioni cieche, più una sessione a contesto esteso, vengono <em>collazionate</em>: si conserva solo ciò su cui divergono.</p>
+                        <p>Ogni divergenza è decisa dall'<strong>editore sull'originale</strong>: nessuna lezione entra nel testo per voto di maggioranza, perché fonti diverse possono sbagliare nella stessa direzione. Dalla validazione nasce il testo attestato, scritto una riga per ogni riga del manoscritto; da quell'unico file si generano automaticamente le serializzazioni in TEI e in testo, confrontate parola per parola da un controllo automatico.</p>
+                        <p>Ogni intervento è annotato in un <strong>registro</strong> (carta, riga, tipo di errore, forma proposta dalla macchina e correzione umana), e da questi registri il protocollo astrae le <em>norme editoriali emergenti</em>, che diventano un ulteriore input per il lotto successivo e ne abbassano il costo.</p>
+                        <p><strong>Stato del lavoro.</strong> Perimetro sperimentale: il manoscritto BCP 2 Qq A 31 della Biblioteca Comunale di Palermo. Protocollo alla versione 1.3. Sono stati chiusi e misurati due lotti da dieci facciate ciascuno, dal frontespizio alla carta 10r. È avviata la seconda fase: quattro dei suoi passaggi sono già in opera dal secondo lotto, mentre restano da realizzare il modello addestrato, deterministico e rieseguibile senza chiavi API, e l'interfaccia d'uso.</p>
+                    </div>
+
+                    <div class="p-6 border-t border-gray-100 shrink-0 bg-gray-50 rounded-b-xl space-y-2">
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-code-branch w-5 text-center"></i> Repository: protocollo completo
+                        </a>
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol/blob/main/protocollo/Protocollo_v1.3.md" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-file-alt w-5 text-center"></i> Documento del protocollo (v1.3)
+                        </a>
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol/blob/main/docs/Nota_al_testo.md" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-book-open w-5 text-center"></i> Nota al testo (norma editoriale)
                         </a>
                     </div>
                 </div>

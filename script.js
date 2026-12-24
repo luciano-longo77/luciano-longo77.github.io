@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 7. Gestione Modali---
     document.addEventListener('keydown', e => {
         if (e.key === 'Escape') {
-            document.querySelectorAll('[id^="modal-"]:not(.hidden)').forEach(m => window.closeModal(m.id));
+            document.querySelectorAll('[role="dialog"][id^="modal-"]:not(.hidden)').forEach(m => window.closeModal(m.id));
         }
     });
 

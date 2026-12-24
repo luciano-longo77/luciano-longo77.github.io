@@ -1097,7 +1097,7 @@
                             <span
                                 class="relative inline-flex items-center gap-2 px-3 py-1.5 bg-gold/20 text-gold text-xs uppercase tracking-widest rounded-full group-hover/card:bg-gold/30 transition-colors duration-300">
                                 <span class="w-1.5 h-1.5 bg-gold rounded-full animate-pulse" aria-hidden="true"></span>
-                                In Analysis
+                                In analysis
                             </span>
                             <span
                                 class="absolute bottom-8 right-8 text-gold/0 group-hover/card:text-gold group-hover/card:translate-x-0 -translate-x-2 transition-all duration-300 text-lg opacity-0 group-hover/card:opacity-100"
@@ -1105,9 +1105,11 @@
                         </article>
 
                         <!-- CARD 4: AI-assisted transcription protocol -->
-                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol" target="_blank" rel="noopener noreferrer"
+                        <article
                             class="group/card relative flex-shrink-0 w-80 md:w-96 bg-brand-800/80 backdrop-blur-sm p-8 rounded-2xl border border-white/5 hover:border-gold/50 hover:shadow-2xl hover:shadow-gold/10 transition-all duration-500 ease-out snap-start cursor-pointer hover:-translate-y-1"
-                            aria-label="AI-assisted transcription protocol: go to the repository">
+                            onclick="openModal('modal-protocollo')" tabindex="0"
+                            onkeydown="if(event.key==='Enter'||event.key===' ')openModal('modal-protocollo')"
+                            aria-label="AI-Assisted Transcription Protocol project: learn more">
                             <div class="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-gold/10 to-transparent rounded-bl-full opacity-0 group-hover/card:opacity-100 transition-opacity duration-500"
                                 aria-hidden="true"></div>
                             <div class="absolute top-4 right-4 w-2 h-2 bg-gold rounded-full animate-pulse"
@@ -1117,7 +1119,7 @@
                                 <span class="absolute -inset-2 bg-gold/20 rounded-full blur-md opacity-0 group-hover/card:opacity-100 transition-opacity duration-300"></span>
                             </div>
                             <h3 class="text-xl font-serif mb-3 relative inline-block">
-                                <span class="relative z-10 group-hover/card:text-gold transition-colors duration-300">AI-assisted transcription protocol</span>
+                                <span class="relative z-10 group-hover/card:text-gold transition-colors duration-300">AI-Assisted Transcription Protocol</span>
                                 <span class="absolute -bottom-1 left-0 w-0 h-px bg-gradient-to-r from-gold to-transparent group-hover/card:w-full transition-all duration-500"></span>
                             </h3>
                             <p class="text-[#cbd5e1] text-sm leading-relaxed">Open, reproducible protocol<br>
@@ -1128,8 +1130,8 @@
                                 In progress
                             </span>
                             <span class="absolute bottom-8 right-8 text-gold/0 group-hover/card:text-gold transition-all duration-300 text-sm opacity-0 group-hover/card:opacity-100"
-                                aria-hidden="true">Go to repo →</span>
-                        </a>
+                                aria-hidden="true">Learn more →</span>
+                        </article>
                     </div>
 
                     <!-- Controls & Dots -->
@@ -1475,6 +1477,59 @@
                         <a href="https://marketplace.sshopencloud.eu/training-material/niqkwP" target="_blank" rel="noopener noreferrer"
                             class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
                             <i class="fas fa-external-link-alt w-5 text-center"></i> Training · SSH Open Marketplace · TEI-AI Model
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+     MODAL 4: PROTOCOLLO
+     ========================================== -->
+        <div id="modal-protocollo" class="fixed inset-0 z-[9999] hidden" role="dialog" aria-modal="true" aria-labelledby="modal-protocollo-title"
+            aria-hidden="true">
+            <div class="absolute inset-0 bg-brand-900/80 backdrop-blur-sm" onclick="closeModal('modal-protocollo')"
+                aria-hidden="true"></div>
+            <div class="flex items-center justify-center min-h-screen p-4">
+                <div class="bg-white rounded-xl shadow-2xl w-full max-w-3xl relative flex flex-col"
+                    style="max-height: 85vh;" onclick="event.stopPropagation()">
+
+                    <div
+                        class="flex justify-between items-center p-6 border-b border-gray-100 shrink-0 bg-white rounded-t-xl z-10">
+                        <h3 id="modal-protocollo-title" class="text-2xl font-serif text-brand-900 flex items-center gap-3">
+                            <i class="fas fa-robot text-gold"></i> AI-Assisted Transcription Protocol
+                        </h3>
+                        <button onclick="closeModal('modal-protocollo')"
+                            class="text-gray-400 hover:text-red-500 hover:bg-gray-100 rounded-full w-8 h-8 flex items-center justify-center transition-colors"
+                            aria-label="Close">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="overflow-y-auto p-8 text-gray-700 space-y-4 text-sm leading-relaxed flex-1">
+                        <p>An operational editorial model to make <strong>interpretive transcription scalable</strong> for homogeneous manuscript corpora, keeping editorial authority over normative decisions in human hands. A large language model (LLM) acts as a <strong>supervised accelerator</strong>, not a decision-maker.</p>
+                        <p>What sets the protocol apart from a digital edition is not the text but the <strong>measurement</strong>: how much human editorial intervention is still required, by class of phenomenon and with the precise locus of each intervention.</p>
+                        <p>The protocol separates <strong>diplomatic (A)</strong> transcription, a service level that is not published, from <strong>interpretive (B)</strong> transcription, which is the edition. Since the second batch, for each page five transcriptions, produced by Claude and Gemini, twice each in blind sessions, plus one extended-context session, are <em>collated</em>: only the points where they diverge are kept.</p>
+                        <p>Every divergence is decided by the <strong>editor against the original</strong>: no reading enters the text by majority vote, because different sources can err in the same direction. Validation yields the attested text, written one line for every line of the manuscript; from that single file the TEI and plain-text serializations are generated automatically and compared word by word by an automated check.</p>
+                        <p>Every intervention is recorded in a <strong>register</strong> (folio, line, error type, the form proposed by the machine and the human correction), and from these registers the protocol abstracts the <em>emerging editorial norms</em>, which become a further input for the next batch and lower its cost.</p>
+                        <p><strong>Project status.</strong> Experimental scope: the manuscript BCP 2 Qq A 31 at the <span lang="it">Biblioteca Comunale di Palermo</span>. Protocol at version 1.3. Two batches of ten pages each have been closed and measured, from the title page to folio 10r. The second phase is under way: four of its steps are already in place since the second batch, while the trained model, deterministic and re-runnable without API keys, and the user interface remain to be built.</p>
+                    </div>
+
+                    <div class="p-6 border-t border-gray-100 shrink-0 bg-gray-50 rounded-b-xl space-y-2">
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-code-branch w-5 text-center"></i> Repository: full protocol
+                        </a>
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol/blob/main/protocollo/Protocollo_v1.3.md" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-file-alt w-5 text-center"></i> Protocol document (v1.3)
+                        </a>
+                        <a href="https://github.com/luciano-longo77/AI-assisted-transcription-protocol/blob/main/docs/Nota_al_testo.md" target="_blank" rel="noopener noreferrer"
+                            class="flex items-center gap-2 text-brand-900 hover:text-gold transition-colors text-sm py-1">
+                            <i class="fas fa-book-open w-5 text-center"></i> <span>Editorial norm (<span lang="it">Nota al testo</span>)</span>
                         </a>
                     </div>
                 </div>
